@@ -3,3 +3,9 @@
 *.tfstate
 *.tfstate.*
 .terraform.lock.hcl
+
+cd ..
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl

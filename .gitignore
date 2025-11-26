@@ -9,3 +9,25 @@ cd ..
 *.tfstate
 *.tfstate.*
 .terraform.lock.hcl
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+.crash/
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.tfstate.backup
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+.terraform.tfstate.backup
+.crash/
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
